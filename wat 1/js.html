@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .btn{
+            width:150px;
+            height:56px;
+            background: black;
+            line-height:56px;
+            font-size:16px !important;
+            color:white;
+            padding:0 30px;
+            border-radius:30px;
+            text-decoration:none;
+            margin:10px;
+            display:flex;
+            /*align-items: center;  */    /* vertical center */
+  justify-content: center;  /* horizontal center */
+  cursor: progress;
+        }
+        .btn:hover{
+            background: green;
+        }
+    </style>
+</head>
+<body>
+
+<p id="demo">first day  </p>
+
+<span>
+    <a href="#" class="btn"
+    onclick="document.getElementById('demo').innerHTML = Date()">Click here</a>
+</span>
+
+<span>
+    <a href="#" class="btn"
+    onclick="document.getElementById('demo').innerHTML = 'Another Btn'">Another Btn</a>
+</span>
+
+</body>
+</html>
